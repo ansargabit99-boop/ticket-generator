@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Conf 2025</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="logo">✦ Coding Conf</div>
+      <h1>Your Journey to Coding Conf<br />2025 Starts Here!</h1>
+      <p class="subtitle">
+        Secure your spot at next year’s biggest coding conference.
+      </p>
+    </header>
+
+    <form class="card">
+      <label class="label">Upload Avatar</label>
+      <div class="upload-box">
+       <label class="label">Upload Avatar</label>
+
+<label class="" for="avatar">
+  <div class="upload-icon">⬆</div>
+  <span id="upload-text">Drag and drop or click to upload</span>
+</label>
+
+<input
+  type="file"
+  id="avatar"
+  accept="image/png, image/jpeg"
+  hidden
+/>
+
+<small class="hint">
+  Upload your photo (JPG or PNG, max size: 500KB).
+</small>
+      </div>
+      <small class="hint">Upload your photo (JPG or PNG, max size: 500KB).</small>
+
+      <label class="label">Full Name</label>
+      <input class="name" type="text" placeholder="" />
+
+      <label class="label">Email Address</label>
+      <input class="email" type="email" placeholder="example@email.com" />
+
+      <label class="label">GitHub Username</label>
+      <input class="git" type="text" placeholder="@yourusername" />
+
+      <button class="Generate" type="submit">Generate My Ticket</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
